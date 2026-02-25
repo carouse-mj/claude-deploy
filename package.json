@@ -1,0 +1,17 @@
+{
+  "name": "claude-deploy",
+  "version": "1.0.0",
+  "description": "Scaffold Claude JSX artifacts into deployable Vite + React projects",
+  "type": "module",
+  "bin": {
+    "claude-deploy": "./bin/claude-deploy.mjs"
+  },
+  "keywords": ["claude", "jsx", "vite", "deploy", "scaffold"],
+  "author": "Karatage",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "commander": "^14.0.3",
+    "fs-extra": "^11.3.3"
+  }
+}
